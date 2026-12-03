@@ -4,13 +4,17 @@
 
 <br>
 
-**Indie Hacker, Software Engineer, Founder**
+23 yo, coding since I'm 12.
 
-Coding since 12. Working as developer since 14.<br>
-Youngest student and first to complete <a href="https://www.42lisboa.com">42 Lisbon</a> in Portugal.<br>
-Built 3D engines and ray tracers from scratch. Shipped products. Led engineering teams.
+Started working at startups at 14 yo.
 
-Now focused again on building my own things.
+Alternative education for life.
+
+Omarchy M team member, Try Omarchy creator.
+
+First and youngest student to complete <a href="https://www.42lisboa.com">42 Lisbon</a>.<br>
+
+I love space, computer graphics, gym and steak.
 
 <br>
 
